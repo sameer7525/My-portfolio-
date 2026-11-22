@@ -1,0 +1,53 @@
+/* ---------- Custom cursor ---------- */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 9999px;
+  opacity: 0; /* GSAP fades it in on the first mouse move */
+  will-change: transform;
+}
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: #fcd34d; /* amber-300 */
+}
+.cursor-ring {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(196, 181, 253, 0.55); /* violet-300 */
+  background-color: rgba(196, 181, 253, 0); /* explicit rgba so GSAP can tween it cleanly */
+}
+
+/* Touch / coarse-pointer devices: no custom cursor at all, normal cursor stays. */
+@media (hover: none), (pointer: coarse) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none !important;
+  }
+}
+
+/* Class is added by <CustomCursor/> only when a real mouse is available. */
+html.has-custom-cursor,
+html.has-custom-cursor * {
+  cursor: none !important;
+}
+
+/* ---------- Nav link underline (animated by useHoverEffects) ---------- */
+.hover-line {
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+a[data-active="true"] > .hover-line {
+  opacity: 0; /* the sliding pill already marks the active link */
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}
