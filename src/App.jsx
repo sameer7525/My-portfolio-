@@ -65,7 +65,7 @@ const projects = [
   {
     title: "TextUtils App",
     text: "A fully responsive app.",
-    image: "",
+    image: "Textutils.jpg",
     github: "https://github.com/sameer7525/TextUtils-App",
     live: "https://textutils-eight-tau.vercel.app",
     tags: ["HTML", "Tailwind CSS", "JavaScript", "React"],
