@@ -57,7 +57,7 @@ const projects = [
   {
     title: "News-Panda App",
     text: "A fully responsive, modern news app",
-    image: "https://cdn.dribbble.com/userupload/2865453/file/original-6aac423cd5dcb68754dc923b43f3459d.jpg?resize=200x0",
+    image: "pimg.jpg",
     github: "https://github.com/sameer7525/News-Panda",
     // live: "https://sameer7525.github.io/To-Do-List-App/",
     tags: ["HTML", "Tailwind CSS", "JavaScript","React","Framer Motion"],
